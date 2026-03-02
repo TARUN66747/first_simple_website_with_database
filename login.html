@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — My Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>My Shop</h1>
+    <button id="btn-theme">Toggle Theme</button>
+  </header>
+
+  <div class="container">
+    <form action="login.php" method="post">
+      <h2>Login</h2>
+      <label>
+        Email:
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <label>
+        Password:
+        <input type="password" name="password" placeholder="••••••••" required />
+      </label>
+      <button class="btn" type="submit">Login</button>
+      <p class="mt-1">
+        No account? <a href="register.html">Register here</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

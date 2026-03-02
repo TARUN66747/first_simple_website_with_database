@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Invoice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Invoice</h1>
+    <button id="btn-theme">Toggle Theme</button>
+  </header>
+  <div class="container">
+    <div id="invoice"></div>
+    <button class="btn" onclick="window.location='catalog.html'">
+      Continue Shopping
+    </button>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", generateInvoice);
+  </script>
+</body>
+</html>
